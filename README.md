@@ -1,16 +1,16 @@
-# Nome do Projeto
+# João Guilherme
 
 Breve descrição do projeto.
 
 ## 📋 Sobre
 
-Este projeto foi desenvolvido com o objetivo de [descreva o objetivo do projeto].
+Este projeto foi desenvolvido com o objetivo de [eu tentar entender oque eu estou fazendo].
 
 ## 🚀 Funcionalidades
 
-- Funcionalidade 1
-- Funcionalidade 2
-- Funcionalidade 3
+- aprender comando do git basicos
+- aprender a criar arquivos github/git
+- saber usar tanto git/github para programar
 
 ## 🛠️ Tecnologias Utilizadas
 
